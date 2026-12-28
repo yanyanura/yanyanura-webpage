@@ -1,0 +1,57 @@
+body {
+  background-color: #000000;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: "Source Code Pro", monospace;
+}
+
+.hero-image {
+  display: flex;
+  flex: 1;
+  justify-content: flex-end;
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.webpage-links {
+  display: block;
+  width: 100%;
+  background: #444e6f;
+  text-align: center;
+}
+
+.socials {
+    display: flex;
+    flex-direction: column;
+}
+
+.button-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.button {
+  display: inline-block;
+  width: 100px;
+  gap: 10px;
+  padding: 10px 20px;
+  background-color: aliceblue;
+  color: #2f4a7c;
+  text-decoration: none;
+  border-radius: 5px;
+  font-family: Verdana, sans-serif;
+}
+
+.placeholder-doodle {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.alignment-1 {
+  display: flex;
+  gap: 255px;
+}
