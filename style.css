@@ -8,8 +8,6 @@ body {
 }
 
 #hero-banner {
-  width: 1350px;
-  height: 600px;
   max-width: 100%;
   height: auto;
   border-radius: 10px;
