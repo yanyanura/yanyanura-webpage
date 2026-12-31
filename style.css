@@ -12,6 +12,8 @@ body {
   height: auto;
   border-radius: 10px;
   object-fit: cover;
+  margin: 0%;
+  padding: 0%;
 }
 
 .webpage-links {
